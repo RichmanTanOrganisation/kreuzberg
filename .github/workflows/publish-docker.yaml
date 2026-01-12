@@ -58,7 +58,7 @@ jobs:
       release_docker: ${{ steps.meta.outputs.release_docker }}
     steps:
       - name: Checkout code (default)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Validate tag and compute version
         id: meta
@@ -79,7 +79,7 @@ jobs:
 
       - name: Re-checkout at target ref
         if: ${{ steps.meta.outputs.checkout_ref != '' }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: ${{ steps.meta.outputs.checkout_ref }}
           fetch-depth: 0
@@ -122,7 +122,7 @@ jobs:
       full_exists: ${{ steps.full.outputs.exists }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: ${{ needs.prepare.outputs.tag }}
 
@@ -167,7 +167,7 @@ jobs:
     if: ${{ needs.prepare.outputs.release_docker == 'true' }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: ${{ needs.prepare.outputs.checkout_ref }}
           fetch-depth: 0
