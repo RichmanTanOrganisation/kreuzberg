@@ -532,7 +532,7 @@ jobs:
 
       - name: Setup Python (macOS)
         if: matrix.label == 'macos-arm64'
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.10'
 
@@ -552,7 +552,7 @@ jobs:
         run: ls -lh target/wheels
 
       - name: Setup Python for smoke test
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.10'
 
