@@ -93,7 +93,7 @@ jobs:
           cache-key-prefix: java-${{ matrix.os }}
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         id: setup-java
         with:
           distribution: 'temurin'
@@ -242,7 +242,7 @@ jobs:
           dest-dir: target/release
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         id: setup-java
         with:
           distribution: 'temurin'

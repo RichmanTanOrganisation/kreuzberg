@@ -866,7 +866,7 @@ jobs:
           cache-key-prefix: benchmarks-java
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         id: setup-java
         with:
           distribution: 'temurin'
@@ -1679,7 +1679,7 @@ jobs:
         run: scripts/benchmarks/restore-binary-permissions.sh
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         id: setup-java
         with:
           distribution: 'temurin'
@@ -1730,7 +1730,7 @@ jobs:
         run: scripts/benchmarks/restore-binary-permissions.sh
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         id: setup-java
         with:
           distribution: 'temurin'

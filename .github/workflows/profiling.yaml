@@ -1113,7 +1113,7 @@ jobs:
           use-sccache: true
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         id: setup-java
         with:
           distribution: 'temurin'
